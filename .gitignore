@@ -1,0 +1,29 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+bin/
+
+# Test coverage
+coverage/
+
+# Logs
+*.log
+npm-debug.log*
+
+# Local runtime artifacts (DB/keys/exports live in ~/.aura, not the repo)
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+
+# Editor / OS noise
+.idea/
+.vscode/
+.DS_Store
+
+# Tooling state
+.claude-flow/
+.swarm/
+.hive-mind/
